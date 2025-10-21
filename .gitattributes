@@ -1,0 +1,1 @@
+coco2017labels-segments.zip filter=lfs diff=lfs merge=lfs -text
